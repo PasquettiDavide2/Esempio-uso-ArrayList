@@ -47,6 +47,11 @@ public class Comune {
         return al;
     }
     
+    public String stampaAbitantiConEta(ArrayList<Persona>ace, int eta){
+        String result= "Abitanti" + eta + "anni \n" + ace;
+        return result;
+    }
+    
     public boolean eliminaAbitante(Persona p) {
         return this.abitanti.remove(p);
     }

@@ -34,13 +34,16 @@ public class EsempioArrayListP {
         for (Persona pers : al){
             System.out.println(pers.toString());
         }*/
-        
+        /*
         System.out.println("Prima della cancellazione");
         System.out.println(c.toString());
         Persona p4 = new Persona ("ubaldo",15);
         c.eliminaAbitante(p2);
         System.out.println("dopo della cancellazione");
         System.out.println(c.toString());
+        */
+        ArrayList<Persona> ace = c.abitantiConEta(15);
+        System.out.println(c.stampaAbitantiConEta(ace, 15));
     }
     
 }
